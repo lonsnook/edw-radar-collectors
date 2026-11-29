@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-28T11:45:48+00:00",
+ "run_at": "2026-11-29T11:47:38+00:00",
  "sources": {
   "Charlotte planning and zoning agendas": {
    "status": "ok",
@@ -34,8 +34,8 @@
    "found": 3,
    "error": "",
    "details": {
-    "rows_returned": 76,
-    "newest_row_date": "2026-11-25"
+    "rows_returned": 84,
+    "newest_row_date": "2026-11-27"
    },
    "new": 0
   },
