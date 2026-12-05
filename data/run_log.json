@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-04T11:59:39+00:00",
+ "run_at": "2026-12-05T11:50:12+00:00",
  "sources": {
   "Charlotte planning and zoning agendas": {
    "status": "ok",
    "found": 6,
    "error": "",
    "details": {
-    "events_in_range": 4,
+    "events_in_range": 8,
     "events_read": 2,
     "agenda_items_seen": 21
    },
@@ -34,22 +34,22 @@
    "found": 3,
    "error": "",
    "details": {
-    "rows_returned": 94,
-    "newest_row_date": "2026-12-02"
+    "rows_returned": 86,
+    "newest_row_date": "2026-12-03"
    },
    "new": 0
   },
   "Raleigh building permits": {
    "status": "ok",
-   "found": 2,
+   "found": 3,
    "error": "",
    "details": {
-    "permits_in_window": 228,
-    "newest_permit_date": "2026-12-01",
-    "rows_returned": 2,
-    "newest_row_date": "2026-11-19"
+    "permits_in_window": 235,
+    "newest_permit_date": "2026-12-02",
+    "rows_returned": 3,
+    "newest_row_date": "2026-12-02"
    },
-   "new": 0
+   "new": 1
   },
   "Dallas building permits": {
    "status": "ok",

@@ -1,4 +1,25 @@
 {
- "date": "2026-12-04",
- "items": []
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "819444396cf8daff",
+   "source": "Raleigh building permits",
+   "metro": "Raleigh",
+   "kind": "Building permit",
+   "title": "BLDG 1 THE BOULDERS AT SIX FORKS - Four-Story, Wood Framed, R-2 Apartment Building (with basements)",
+   "detail": "800  Boulder Bluff Rd. Reported cost $96,560,407. Owner: RBD SIX FORKS, LLC. Contractor: HAROLD K. JORDAN & COMPANY.",
+   "date": "2026-12-02",
+   "url": "https://data.raleighnc.gov",
+   "units": null,
+   "matched": [
+    "apartment"
+   ],
+   "address": "800  Boulder Bluff Rd",
+   "cost": 96560407,
+   "owner": "RBD SIX FORKS, LLC",
+   "general_contractor": "HAROLD K. JORDAN & COMPANY",
+   "stage_hint": "Permit issued, construction starting or underway",
+   "first_seen": "2026-12-05"
+  }
+ ]
 }
