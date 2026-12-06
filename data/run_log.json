@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-05T11:50:12+00:00",
+ "run_at": "2026-12-06T11:46:36+00:00",
  "sources": {
   "Charlotte planning and zoning agendas": {
    "status": "ok",
@@ -34,8 +34,8 @@
    "found": 3,
    "error": "",
    "details": {
-    "rows_returned": 86,
-    "newest_row_date": "2026-12-03"
+    "rows_returned": 91,
+    "newest_row_date": "2026-12-04"
    },
    "new": 0
   },
@@ -44,12 +44,12 @@
    "found": 3,
    "error": "",
    "details": {
-    "permits_in_window": 235,
-    "newest_permit_date": "2026-12-02",
+    "permits_in_window": 265,
+    "newest_permit_date": "2026-12-03",
     "rows_returned": 3,
     "newest_row_date": "2026-12-02"
    },
-   "new": 1
+   "new": 0
   },
   "Dallas building permits": {
    "status": "ok",
