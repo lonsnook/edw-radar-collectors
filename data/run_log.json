@@ -1,15 +1,10 @@
 {
- "run_at": "2026-12-06T11:46:36+00:00",
+ "run_at": "2026-12-07T12:01:26+00:00",
  "sources": {
   "Charlotte planning and zoning agendas": {
-   "status": "ok",
-   "found": 6,
-   "error": "",
-   "details": {
-    "events_in_range": 8,
-    "events_read": 2,
-    "agenda_items_seen": 21
-   },
+   "status": "error",
+   "found": 0,
+   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://webapi.legistar.com/v1/charlottenc/events?%24filter=EventDate+ge+datetime%272026-11-23%27+and+EventDate+le+datetime%272027-02-05%27",
    "new": 0
   },
   "Greensboro City Council agendas": {
@@ -19,14 +14,9 @@
    "new": 0
   },
   "Winston-Salem City Council agendas": {
-   "status": "ok",
+   "status": "error",
    "found": 0,
-   "error": "",
-   "details": {
-    "events_in_range": 1,
-    "events_read": 1,
-    "agenda_items_seen": 41
-   },
+   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://webapi.legistar.com/v1/winston-salem/events?%24filter=EventDate+ge+datetime%272026-11-23%27+and+EventDate+le+datetime%272027-02-05%27",
    "new": 0
   },
   "Chicago building permits": {
@@ -44,7 +34,7 @@
    "found": 3,
    "error": "",
    "details": {
-    "permits_in_window": 265,
+    "permits_in_window": 264,
     "newest_permit_date": "2026-12-03",
     "rows_returned": 3,
     "newest_row_date": "2026-12-02"
