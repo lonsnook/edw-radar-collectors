@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-09T12:33:24+00:00",
+ "run_at": "2026-12-11T04:16:26+00:00",
  "sources": {
   "Charlotte planning and zoning agendas": {
    "status": "ok",
@@ -23,30 +23,30 @@
    "found": 0,
    "error": "",
    "details": {
-    "events_in_range": 1,
+    "events_in_range": 5,
     "events_read": 1,
-    "agenda_items_seen": 41
+    "agenda_items_seen": 43
    },
    "new": 0
   },
   "Chicago building permits": {
    "status": "ok",
-   "found": 2,
+   "found": 0,
    "error": "",
    "details": {
-    "rows_returned": 77,
-    "newest_row_date": "2026-12-07"
+    "rows_returned": 73,
+    "newest_row_date": "2026-12-09"
    },
    "new": 0
   },
   "Raleigh building permits": {
    "status": "ok",
-   "found": 3,
+   "found": 1,
    "error": "",
    "details": {
-    "permits_in_window": 246,
-    "newest_permit_date": "2026-12-08",
-    "rows_returned": 3,
+    "permits_in_window": 199,
+    "newest_permit_date": "2026-12-09",
+    "rows_returned": 1,
     "newest_row_date": "2026-12-02"
    },
    "new": 0
