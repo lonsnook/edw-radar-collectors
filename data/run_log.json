@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-11T04:16:26+00:00",
+ "run_at": "2026-12-12T04:00:47+00:00",
  "sources": {
   "Charlotte planning and zoning agendas": {
    "status": "ok",
    "found": 6,
    "error": "",
    "details": {
-    "events_in_range": 7,
+    "events_in_range": 8,
     "events_read": 2,
     "agenda_items_seen": 21
    },
@@ -34,8 +34,8 @@
    "found": 0,
    "error": "",
    "details": {
-    "rows_returned": 73,
-    "newest_row_date": "2026-12-09"
+    "rows_returned": 71,
+    "newest_row_date": "2026-12-10"
    },
    "new": 0
   },
@@ -44,8 +44,8 @@
    "found": 1,
    "error": "",
    "details": {
-    "permits_in_window": 199,
-    "newest_permit_date": "2026-12-09",
+    "permits_in_window": 203,
+    "newest_permit_date": "2026-12-10",
     "rows_returned": 1,
     "newest_row_date": "2026-12-02"
    },
