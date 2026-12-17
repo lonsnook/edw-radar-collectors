@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T20:13:24+00:00",
+ "run_at": "2026-12-17T17:10:38+00:00",
  "sources": {
   "Charlotte planning and zoning agendas": {
    "status": "ok",
@@ -10,7 +10,7 @@
     "events_read": 2,
     "agenda_items_seen": 40
    },
-   "new": 10
+   "new": 0
   },
   "Greensboro City Council agendas": {
    "status": "disabled",
@@ -34,8 +34,8 @@
    "found": 0,
    "error": "",
    "details": {
-    "rows_returned": 71,
-    "newest_row_date": "2026-12-15"
+    "rows_returned": 68,
+    "newest_row_date": "2026-12-16"
    },
    "new": 0
   },
@@ -44,8 +44,8 @@
    "found": 1,
    "error": "",
    "details": {
-    "permits_in_window": 193,
-    "newest_permit_date": "2026-12-14",
+    "permits_in_window": 206,
+    "newest_permit_date": "2026-12-15",
     "rows_returned": 1,
     "newest_row_date": "2026-12-02"
    },
