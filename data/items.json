@@ -1,6 +1,289 @@
 {
  "items": [
   {
+   "id": "01781ab616f087bc",
+   "source": "Charlotte planning and zoning agendas",
+   "metro": "Charlotte",
+   "kind": "Planning agenda",
+   "title": "Rezoning Petition: 2025-036 by Rangeworks",
+   "detail": "Zoning Committee Work Session meeting. Status: Agenda Ready. DEFERRAL",
+   "date": "2027-01-05",
+   "url": "https://charlottenc.legistar.com/MeetingDetail.aspx?LEGID=2068&GID=536&G=BE036CCA-47DC-4396-B00E-55A8D4A8D752",
+   "units": null,
+   "matched": [],
+   "matter_file": "15-27191",
+   "stage_hint": "Rezoning or planning stage, before construction",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "1bc302235732edcf",
+   "source": "Charlotte planning and zoning agendas",
+   "metro": "Charlotte",
+   "kind": "Planning agenda",
+   "title": "Rezoning Petition: 2026-023 by Middleburg",
+   "detail": "Zoning Committee Work Session meeting. Status: Agenda Ready. Plan details: about 20.15 acres; 293 units or beds mentioned.",
+   "date": "2027-01-05",
+   "url": "https://charlottenc.legistar.com/MeetingDetail.aspx?LEGID=2068&GID=536&G=BE036CCA-47DC-4396-B00E-55A8D4A8D752",
+   "units": 293,
+   "matched": [
+    "multi-family",
+    "apartment"
+   ],
+   "matter_file": "15-27193",
+   "documents": [
+    {
+     "name": "2026-023-PostHSA",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/f3e2c382-a4eb-4b2a-9902-39e5966a2d0e.pdf"
+    },
+    {
+     "name": "2026-023-SitePlanRev-2026-12-22",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/a4104acb-e6e0-4179-96ae-df8bc709d805.pdf"
+    },
+    {
+     "name": "2026-023-Consistency",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/c3a747f0-f970-4b6f-80c9-a4fad2e00284.pdf"
+    }
+   ],
+   "stage_hint": "Rezoning or planning stage, before construction",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "1f0607370b4bbf94",
+   "source": "Charlotte planning and zoning agendas",
+   "metro": "Charlotte",
+   "kind": "Planning agenda",
+   "title": "Rezoning Petition: 2026-025 by Olympia & Wright Homes",
+   "detail": "Zoning Committee Work Session meeting. Status: Agenda Ready. DEFERRAL",
+   "date": "2027-01-05",
+   "url": "https://charlottenc.legistar.com/MeetingDetail.aspx?LEGID=2068&GID=536&G=BE036CCA-47DC-4396-B00E-55A8D4A8D752",
+   "units": null,
+   "matched": [],
+   "matter_file": "15-27194",
+   "stage_hint": "Rezoning or planning stage, before construction",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "1591894e321574c4",
+   "source": "Charlotte planning and zoning agendas",
+   "metro": "Charlotte",
+   "kind": "Planning agenda",
+   "title": "Rezoning Petition: 2026-042 by Eminent Investments, LLC",
+   "detail": "Zoning Committee Work Session meeting. Status: Agenda Ready. Plan details: about 5.46 acres; 153 units or beds mentioned.",
+   "date": "2027-01-05",
+   "url": "https://charlottenc.legistar.com/MeetingDetail.aspx?LEGID=2068&GID=536&G=BE036CCA-47DC-4396-B00E-55A8D4A8D752",
+   "units": 153,
+   "matched": [
+    "multi-family",
+    "apartment"
+   ],
+   "matter_file": "15-27196",
+   "documents": [
+    {
+     "name": "2026-042-PostHSA",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/7e9fa2f1-072c-4386-9b7b-bdb02418bba0.pdf"
+    },
+    {
+     "name": "2026-042-SitePlanRev-26-12-22",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/da050205-256e-4c95-8a76-34b7934713d1.pdf"
+    },
+    {
+     "name": "2026-042-Consistency",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/b89bfa29-b5a6-4210-99e4-b1e464e640a6.pdf"
+    }
+   ],
+   "stage_hint": "Rezoning or planning stage, before construction",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "099371c7ef7469ec",
+   "source": "Charlotte planning and zoning agendas",
+   "metro": "Charlotte",
+   "kind": "Planning agenda",
+   "title": "Rezoning Petition: 2026-054 by Chisolm Communities, LLC",
+   "detail": "Zoning Committee Work Session meeting. Status: Agenda Ready. Plan details: about 1.97 acres.",
+   "date": "2027-01-05",
+   "url": "https://charlottenc.legistar.com/MeetingDetail.aspx?LEGID=2068&GID=536&G=BE036CCA-47DC-4396-B00E-55A8D4A8D752",
+   "units": null,
+   "matched": [
+    "multi-family"
+   ],
+   "matter_file": "15-27202",
+   "documents": [
+    {
+     "name": "2026-054-PostHSA",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/4b888b46-06a2-4e4c-a5d7-26430efb88aa.pdf"
+    },
+    {
+     "name": "2026-054-Consistency",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/b6e236c5-d7cb-4820-95fb-692ab5cd18a5.pdf"
+    },
+    {
+     "name": "2026-054-CDNotes",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/6a574a54-79bb-4fd7-9c7f-d41f942ff8f9.pdf"
+    }
+   ],
+   "stage_hint": "Rezoning or planning stage, before construction",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "2c2d2aadb75b21dd",
+   "source": "Charlotte planning and zoning agendas",
+   "metro": "Charlotte",
+   "kind": "Planning agenda",
+   "title": "Rezoning Petition: 2026-068 by Hendrick Automotive Group",
+   "detail": "Zoning Committee Work Session meeting. Status: Agenda Ready. Plan details: about 10.75 acres.",
+   "date": "2027-01-05",
+   "url": "https://charlottenc.legistar.com/MeetingDetail.aspx?LEGID=2068&GID=536&G=BE036CCA-47DC-4396-B00E-55A8D4A8D752",
+   "units": null,
+   "matched": [
+    "multi-family"
+   ],
+   "matter_file": "15-27206",
+   "documents": [
+    {
+     "name": "2026-068-PostHSA",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/077931c0-965e-4b58-a26a-d2deda774c8c.pdf"
+    },
+    {
+     "name": "2026-068-SitePlan-9-15-26",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/2e4bee87-6aeb-4453-b7c4-72e2d966872c.pdf"
+    },
+    {
+     "name": "2026-068-Consistency",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/2364e302-d1db-4214-9111-2badf783b7a4.pdf"
+    }
+   ],
+   "stage_hint": "Rezoning or planning stage, before construction",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "4852d8478e3add40",
+   "source": "Charlotte planning and zoning agendas",
+   "metro": "Charlotte",
+   "kind": "Planning agenda",
+   "title": "Rezoning Petition: 2026-069 by D&K 2 Investment Group, LLC",
+   "detail": "Zoning Committee Work Session meeting. Status: Agenda Ready. Plan details: about 5.6 acres.",
+   "date": "2027-01-05",
+   "url": "https://charlottenc.legistar.com/MeetingDetail.aspx?LEGID=2068&GID=536&G=BE036CCA-47DC-4396-B00E-55A8D4A8D752",
+   "units": null,
+   "matched": [
+    "multi-family",
+    "apartment"
+   ],
+   "matter_file": "15-27207",
+   "documents": [
+    {
+     "name": "2026-069-PostHSA",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/2c1c21f1-9c7f-4b3e-96e8-c1ce5df92f53.pdf"
+    },
+    {
+     "name": "2026-069-SitePlanRev-26-12-22",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/c66fb4a0-fae4-4dea-ae30-9b1dd7de5f3d.pdf"
+    },
+    {
+     "name": "2026-069-Consistency",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/2be55e93-9d3b-4d0d-a2b7-e4621a72391e.pdf"
+    }
+   ],
+   "stage_hint": "Rezoning or planning stage, before construction",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "a9a1017f2c82135b",
+   "source": "Charlotte planning and zoning agendas",
+   "metro": "Charlotte",
+   "kind": "Planning agenda",
+   "title": "Rezoning Petition: 2026-071 by Davis Moore Investment Management, LLC",
+   "detail": "Zoning Committee Work Session meeting. Status: Agenda Ready. Plan details: about 1.58 acres.",
+   "date": "2027-01-05",
+   "url": "https://charlottenc.legistar.com/MeetingDetail.aspx?LEGID=2068&GID=536&G=BE036CCA-47DC-4396-B00E-55A8D4A8D752",
+   "units": null,
+   "matched": [
+    "multi-family"
+   ],
+   "matter_file": "15-27208",
+   "documents": [
+    {
+     "name": "2026-071-PostHSA",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/796bfeef-0193-45b4-927d-d8df8e68e643.pdf"
+    },
+    {
+     "name": "2026-071-SitePlanRev-26-12-22",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/91e16133-dfb5-4c1d-9cff-f25a2dab829e.pdf"
+    },
+    {
+     "name": "2026-071-Consistency",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/83264a7b-e21f-4edf-b950-ec670f3bb72c.pdf"
+    }
+   ],
+   "stage_hint": "Rezoning or planning stage, before construction",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "e33c1d4039b5f725",
+   "source": "Charlotte planning and zoning agendas",
+   "metro": "Charlotte",
+   "kind": "Planning agenda",
+   "title": "Rezoning Petition: 2026-078 by Charlotte Planning, Design & Development Department - Text Amendment",
+   "detail": "Zoning Committee Work Session meeting. Status: Agenda Ready. Plan details: plan PDFs could not be read automatically, open the documents. TEXT AMENDMENT",
+   "date": "2027-01-05",
+   "url": "https://charlottenc.legistar.com/MeetingDetail.aspx?LEGID=2068&GID=536&G=BE036CCA-47DC-4396-B00E-55A8D4A8D752",
+   "units": null,
+   "matched": [],
+   "matter_file": "15-27209",
+   "documents": [
+    {
+     "name": "2026_078_POST SA",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/b8200318-f9ed-4a8a-bb2f-db82ad103436.pdf"
+    },
+    {
+     "name": "2026-078 Text Amendment_UPDATED 12.17.26",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/5d42e8d2-5557-4119-a189-31fb685af64d.pdf"
+    },
+    {
+     "name": "2026-078-Consistency",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/22331e64-e021-422f-8d81-3e4c9861e933.pdf"
+    }
+   ],
+   "stage_hint": "Rezoning or planning stage, before construction",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "044571f6440fc05f",
+   "source": "Charlotte planning and zoning agendas",
+   "metro": "Charlotte",
+   "kind": "Planning agenda",
+   "title": "Rezoning Petition: 2022-048 by Joe Niland of BGE Inc. - Innovative Request",
+   "detail": "Zoning Committee Work Session meeting. Status: Agenda Ready. Innovative Request",
+   "date": "2027-01-05",
+   "url": "https://charlottenc.legistar.com/MeetingDetail.aspx?LEGID=2068&GID=536&G=BE036CCA-47DC-4396-B00E-55A8D4A8D752",
+   "units": null,
+   "matched": [
+    "multi-family"
+   ],
+   "matter_file": "15-27210",
+   "documents": [
+    {
+     "name": "2022-048 Innov_Request_PID02965107",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/3a776b7e-522e-4cd2-9262-52dc4981be66.pdf"
+    },
+    {
+     "name": "Mallard Glen innovative request 2026.12.15",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/8a58660a-a5d5-44a8-878e-f002336df7da.pdf"
+    },
+    {
+     "name": "2026-1215 - Mallard Glen Site Plan",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/3c7706f2-7184-4366-ba1f-bfe339a75a0b.pdf"
+    },
+    {
+     "name": "APPROVED-RZP-2022-048",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/45653bf9-5136-4ce3-8c4e-e0c896de8a35.pdf"
+    }
+   ],
+   "stage_hint": "Rezoning or planning stage, before construction",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "bbf2e14efc375901",
    "source": "Charlotte planning and zoning agendas",
    "metro": "Charlotte",
